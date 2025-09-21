@@ -1,0 +1,18 @@
+{
+  "name": "local-event-hub",
+  "version": "1.0.0",
+  "description": "A modern web application for discovering, creating, and managing local events",
+  "main": "index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd server && npm start",
+    "client": "cd client && npm run dev",
+    "build": "cd client && npm run build"
+  },
+  "keywords": ["events", "local", "hub", "community"],
+  "author": "Local Event Hub Team",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^7.6.0"
+  }
+}
